@@ -1,0 +1,76 @@
+# -------------------------
+# GLOBAL / OS FILES
+# -------------------------
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# -------------------------
+# PYTHON (backend)
+# -------------------------
+backend/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.venv/
+backend/venv/
+backend/dist/
+backend/build/
+backend/*.egg-info/
+backend/.coverage
+backend/coverage.xml
+
+# SQLite (if used in dev)
+backend/*.db
+
+# -------------------------
+# ENV / SECRETS
+# -------------------------
+*.env
+*.env.*
+backend/.env
+frontend/.env
+.env
+.env.local
+
+# -------------------------
+# NODE / FRONTEND (Vite + React + TS)
+# -------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.npm/
+frontend/.cache/
+frontend/.eslintcache
+frontend/.parcel-cache
+frontend/.vite/
+frontend/.turbo/
+frontend/*.log
+
+# -------------------------
+# VSCODE / EDITOR FILES
+# -------------------------
+.vscode/
+.idea/
+*.iml
+
+# -------------------------
+# DOCKER
+# -------------------------
+db_data/
+**/db_data/
+docker-volume-*/
+
+# Ignore docker build artifacts
+**/__pycache__/
+**/.python-version
+
+# -------------------------
+# GIT
+# -------------------------
+.gitignore
